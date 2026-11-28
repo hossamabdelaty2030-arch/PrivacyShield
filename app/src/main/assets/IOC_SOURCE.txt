@@ -1,0 +1,4 @@
+Spyware indicators (ioc.yaml) come from the Echap "Stalkerware Indicators of Compromise" project:
+https://github.com/AssoEchap/stalkerware-indicators
+Licensed under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Maintained by Julien Voisin and Tek for Echap.
+The app downloads the latest version of this file automatically once a day.
